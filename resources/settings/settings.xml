@@ -1,29 +1,16 @@
 <settings>
     <setting propertyKey="@Properties.use24Hour" title="@Strings.TimeFormatTitle">
-        <settingConfig type="list">
-            <listEntry value="false">@Strings.Format12H</listEntry>
-            <listEntry value="true">@Strings.Format24H</listEntry>
-        </settingConfig>
+        <settingConfig type="boolean" />
     </setting>
-
     <setting propertyKey="@Properties.smoothHour" title="@Strings.HourModeTitle">
-        <settingConfig type="list">
-            <listEntry value="false">@Strings.ModeSnap</listEntry>
-            <listEntry value="true">@Strings.ModeSmooth</listEntry>
-        </settingConfig>
+        <settingConfig type="boolean" />
     </setting>
-
     <setting propertyKey="@Properties.darkMode" title="@Strings.ThemeTitle">
-        <settingConfig type="list">
-            <listEntry value="false">@Strings.ThemeLight</listEntry>
-            <listEntry value="true">@Strings.ThemeDark</listEntry>
-        </settingConfig>
+        <settingConfig type="boolean" />
     </setting>
-
     <setting propertyKey="@Properties.tickLength" title="@Strings.TickLengthTitle">
         <settingConfig type="numeric" min="10" max="50" />
     </setting>
-
     <setting propertyKey="@Properties.tickWidth" title="@Strings.TickWidthTitle">
         <settingConfig type="numeric" min="1" max="5" />
     </setting>

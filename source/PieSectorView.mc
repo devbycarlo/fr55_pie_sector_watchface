@@ -122,7 +122,7 @@ class PieSectorView extends WatchUi.WatchFace {
             steps = 1;
         }
 
-        var pts = new Array<Array<Number>>[steps + 2];
+        var pts = new [steps + 2];
         pts[0] = [cx, cy];
 
         for (var i = 0; i <= steps; i++) {

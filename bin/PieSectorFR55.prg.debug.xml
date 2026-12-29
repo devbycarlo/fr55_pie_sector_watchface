@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="C:\Users\Administrator\Local Sites\fr55_pie_sector_watchface\manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorApp.mc" id="1" lineNum="5" parent="globals/PieSectorApp" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="2" lineNum="7" parent="globals/Rez" pc="268435479" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="3" lineNum="8" parent="globals/PieSectorView" pc="268435503" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorApp.mc" id="4" lineNum="12" parent="globals/PieSectorApp" pc="268435522" symbol="onStart"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorApp.mc" id="5" lineNum="23" parent="globals/PieSectorApp" pc="268435525" symbol="onSettingsChanged"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorApp.mc" id="5" lineNum="24" parent="globals/PieSectorApp" pc="268435527" symbol="onSettingsChanged"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorApp.mc" id="5" lineNum="25" parent="globals/PieSectorApp" pc="268435540" symbol="onSettingsChanged"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorApp.mc" id="5" lineNum="27" parent="globals/PieSectorApp" pc="268435561" symbol="onSettingsChanged"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorApp.mc" id="6" lineNum="18" parent="globals/PieSectorApp" pc="268435578" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorApp.mc" id="6" lineNum="19" parent="globals/PieSectorApp" pc="268435580" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorApp.mc" id="6" lineNum="20" parent="globals/PieSectorApp" pc="268435610" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorApp.mc" id="7" lineNum="8" parent="globals/PieSectorApp" pc="268435633" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorApp.mc" id="7" lineNum="9" parent="globals/PieSectorApp" pc="268435635" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorApp.mc" id="8" lineNum="15" parent="globals/PieSectorApp" pc="268435654" symbol="onStop"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="9" lineNum="49" parent="globals/PieSectorView" pc="268435657" symbol="onLayout"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="9" lineNum="50" parent="globals/PieSectorView" pc="268435659" symbol="onLayout"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="9" lineNum="51" parent="globals/PieSectorView" pc="268435684" symbol="onLayout"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="9" lineNum="52" parent="globals/PieSectorView" pc="268435709" symbol="onLayout"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="111" parent="globals/PieSectorView" pc="268435763" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="112" parent="globals/PieSectorView" pc="268435767" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="114" parent="globals/PieSectorView" pc="268435783" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="115" parent="globals/PieSectorView" pc="268435794" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="116" parent="globals/PieSectorView" pc="268435812" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="119" parent="globals/PieSectorView" pc="268435816" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="120" parent="globals/PieSectorView" pc="268435823" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="121" parent="globals/PieSectorView" pc="268435854" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="122" parent="globals/PieSectorView" pc="268435865" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="125" parent="globals/PieSectorView" pc="268435875" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="126" parent="globals/PieSectorView" pc="268435886" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="128" parent="globals/PieSectorView" pc="268435920" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="129" parent="globals/PieSectorView" pc="268435935" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="130" parent="globals/PieSectorView" pc="268435942" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="131" parent="globals/PieSectorView" pc="268435950" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="133" parent="globals/PieSectorView" pc="268435957" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="134" parent="globals/PieSectorView" pc="268435973" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="135" parent="globals/PieSectorView" pc="268436013" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="136" parent="globals/PieSectorView" pc="268436053" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="10" lineNum="139" parent="globals/PieSectorView" pc="268436103" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="11" lineNum="26" parent="globals/PieSectorView" pc="268436118" symbol="loadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="11" lineNum="27" parent="globals/PieSectorView" pc="268436122" symbol="loadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="11" lineNum="28" parent="globals/PieSectorView" pc="268436144" symbol="loadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="11" lineNum="29" parent="globals/PieSectorView" pc="268436162" symbol="loadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="11" lineNum="31" parent="globals/PieSectorView" pc="268436175" symbol="loadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="11" lineNum="32" parent="globals/PieSectorView" pc="268436197" symbol="loadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="11" lineNum="33" parent="globals/PieSectorView" pc="268436215" symbol="loadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="11" lineNum="35" parent="globals/PieSectorView" pc="268436228" symbol="loadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="11" lineNum="36" parent="globals/PieSectorView" pc="268436250" symbol="loadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="11" lineNum="37" parent="globals/PieSectorView" pc="268436268" symbol="loadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="11" lineNum="39" parent="globals/PieSectorView" pc="268436281" symbol="loadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="11" lineNum="40" parent="globals/PieSectorView" pc="268436303" symbol="loadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="11" lineNum="41" parent="globals/PieSectorView" pc="268436321" symbol="loadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="11" lineNum="43" parent="globals/PieSectorView" pc="268436334" symbol="loadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="11" lineNum="44" parent="globals/PieSectorView" pc="268436356" symbol="loadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="11" lineNum="45" parent="globals/PieSectorView" pc="268436374" symbol="loadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="12" lineNum="21" parent="globals/PieSectorView" pc="268436388" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="12" lineNum="22" parent="globals/PieSectorView" pc="268436390" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="12" lineNum="23" parent="globals/PieSectorView" pc="268436408" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="55" parent="globals/PieSectorView" pc="268436421" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="56" parent="globals/PieSectorView" pc="268436425" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="57" parent="globals/PieSectorView" pc="268436451" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="60" parent="globals/PieSectorView" pc="268436477" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="61" parent="globals/PieSectorView" pc="268436493" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="63" parent="globals/PieSectorView" pc="268436505" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="64" parent="globals/PieSectorView" pc="268436522" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="65" parent="globals/PieSectorView" pc="268436532" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="68" parent="globals/PieSectorView" pc="268436542" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="69" parent="globals/PieSectorView" pc="268436549" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="71" parent="globals/PieSectorView" pc="268436560" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="72" parent="globals/PieSectorView" pc="268436598" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="75" parent="globals/PieSectorView" pc="268436611" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="76" parent="globals/PieSectorView" pc="268436621" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="77" parent="globals/PieSectorView" pc="268436659" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="81" parent="globals/PieSectorView" pc="268436669" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="84" parent="globals/PieSectorView" pc="268436679" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="85" parent="globals/PieSectorView" pc="268436690" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="89" parent="globals/PieSectorView" pc="268436735" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="90" parent="globals/PieSectorView" pc="268436754" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="91" parent="globals/PieSectorView" pc="268436771" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="94" parent="globals/PieSectorView" pc="268436807" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="95" parent="globals/PieSectorView" pc="268436814" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="98" parent="globals/PieSectorView" pc="268436828" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="99" parent="globals/PieSectorView" pc="268436844" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="100" parent="globals/PieSectorView" pc="268436896" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="101" parent="globals/PieSectorView" pc="268436948" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="102" parent="globals/PieSectorView" pc="268437009" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="104" parent="globals/PieSectorView" pc="268437070" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="105" parent="globals/PieSectorView" pc="268437089" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="106" parent="globals/PieSectorView" pc="268437109" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\fr55_pie_sector_watchface\\source\\PieSectorView.mc" id="13" lineNum="107" parent="globals/PieSectorView" pc="268437129" symbol="onUpdate"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry field="true" id="13" symbol="&lt;globals/PieSectorView/&lt;&gt;_tickLen&gt;"/>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry field="true" id="9" symbol="&lt;globals/PieSectorView/&lt;&gt;_cy&gt;"/>
+        <entry field="true" id="8" symbol="&lt;globals/PieSectorView/&lt;&gt;_cx&gt;"/>
+        <entry id="8389683" method="true" symbol="onSettingsChanged"/>
+        <entry id="5" object="true" symbol="PieSectorApp"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="23" symbol="ModeSmooth"/>
+        <entry field="true" id="22" symbol="HourModeTitle"/>
+        <entry field="true" id="19" symbol="AppName"/>
+        <entry id="4" module="true" symbol="globals/Rez/Strings"/>
+        <entry field="true" id="11" symbol="&lt;globals/PieSectorView/&lt;&gt;_radius&gt;"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry field="true" id="30" symbol="TimeFormatTitle"/>
+        <entry id="8390425" module="true" symbol="Properties"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8389122" method="true" symbol="onLayout"/>
+        <entry field="true" id="15" symbol="&lt;globals/PieSectorView/&lt;&gt;_use24Hour&gt;"/>
+        <entry field="true" id="14" symbol="&lt;globals/PieSectorView/&lt;&gt;_tickWidth&gt;"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry field="true" id="26" symbol="ThemeLight"/>
+        <entry field="true" id="29" symbol="TickWidthTitle"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry field="true" id="7" symbol="&lt;globals/PieSectorApp/&lt;&gt;_view&gt;"/>
+        <entry field="true" id="28" symbol="TickLengthTitle"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry field="true" id="21" symbol="Format24H"/>
+        <entry field="true" id="18" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="6" object="true" symbol="PieSectorView"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry field="true" id="24" symbol="ModeSnap"/>
+        <entry id="8388641" module="true" symbol="Math"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry id="16" method="true" symbol="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;"/>
+        <entry field="true" id="20" symbol="Format12H"/>
+        <entry field="true" id="27" symbol="ThemeTitle"/>
+        <entry field="true" id="12" symbol="&lt;globals/PieSectorView/&lt;&gt;_smoothHour&gt;"/>
+        <entry id="17" method="true" symbol="loadSettings"/>
+        <entry field="true" id="25" symbol="ThemeDark"/>
+        <entry field="true" id="10" symbol="&lt;globals/PieSectorView/&lt;&gt;_darkMode&gt;"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435762" name="dc" stackId="1" startPc="268435657"/>
+        <entry arg="true" endPc="268436117" name="dc" stackId="1" startPc="268435763"/>
+        <entry arg="true" endPc="268436117" name="cx" stackId="2" startPc="268435763"/>
+        <entry arg="true" endPc="268436117" name="cy" stackId="3" startPc="268435763"/>
+        <entry arg="true" endPc="268436117" name="r" stackId="4" startPc="268435763"/>
+        <entry arg="true" endPc="268436117" name="deg" stackId="5" startPc="268435763"/>
+        <entry arg="true" endPc="268436117" name="color" stackId="6" startPc="268435763"/>
+        <entry endPc="268436116" name="stepDeg" stackId="7" startPc="268435767"/>
+        <entry endPc="268436116" name="steps" stackId="8" startPc="268435767"/>
+        <entry endPc="268436116" name="pts" stackId="9" startPc="268435767"/>
+        <entry endPc="268436102" name="i" stackId="10" startPc="268435935"/>
+        <entry endPc="268436089" name="aDeg" stackId="11" startPc="268435935"/>
+        <entry endPc="268436089" name="rad" stackId="12" startPc="268435935"/>
+        <entry endPc="268436089" name="px" stackId="13" startPc="268435935"/>
+        <entry endPc="268436089" name="py" stackId="14" startPc="268435935"/>
+        <entry endPc="268436386" name="use24" stackId="1" startPc="268436122"/>
+        <entry endPc="268436386" name="smooth" stackId="2" startPc="268436122"/>
+        <entry endPc="268436386" name="dark" stackId="3" startPc="268436122"/>
+        <entry endPc="268436386" name="tLen" stackId="4" startPc="268436122"/>
+        <entry endPc="268436386" name="tWid" stackId="5" startPc="268436122"/>
+        <entry arg="true" endPc="268437146" name="dc" stackId="1" startPc="268436421"/>
+        <entry endPc="268437145" name="bgColor" stackId="2" startPc="268436425"/>
+        <entry endPc="268437145" name="fgColor" stackId="3" startPc="268436425"/>
+        <entry endPc="268437145" name="clock" stackId="4" startPc="268436425"/>
+        <entry endPc="268437145" name="hour" stackId="5" startPc="268436425"/>
+        <entry endPc="268437145" name="min" stackId="6" startPc="268436425"/>
+        <entry endPc="268437145" name="sectorDeg" stackId="7" startPc="268436425"/>
+        <entry endPc="268436607" name="hVal" stackId="8" startPc="268436560"/>
+        <entry endPc="268436668" name="h12" stackId="9" startPc="268436611"/>
+        <entry endPc="268436668" name="hVal" stackId="10" startPc="268436611"/>
+        <entry endPc="268437145" name="minDeg" stackId="11" startPc="268436425"/>
+        <entry endPc="268437145" name="insideSector" stackId="12" startPc="268436425"/>
+        <entry endPc="268437145" name="tickColor" stackId="13" startPc="268436425"/>
+        <entry endPc="268437145" name="minRad" stackId="14" startPc="268436425"/>
+        <entry endPc="268437145" name="xOuter" stackId="15" startPc="268436425"/>
+        <entry endPc="268437145" name="yOuter" stackId="16" startPc="268436425"/>
+        <entry endPc="268437145" name="xInner" stackId="17" startPc="268436425"/>
+        <entry endPc="268437145" name="yInner" stackId="18" startPc="268436425"/>
+    </localVars>
+    <deviceInfo deviceVersion="3d0fb192a2cf01699aefd0f384af3f527e5885bd" partNumber="006-B3869-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ThemeDark"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="TimeFormatTitle"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ModeSnap"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="TickWidthTitle"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ThemeLight"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Format12H"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Format24H"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="HourModeTitle"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ThemeTitle"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ModeSmooth"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="TickLengthTitle"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="55" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/PieSectorApp" offset="118" parentId="globals" symbolId="PieSectorApp" type="class"/>
+        <dataEntry label="globals/Rez" offset="205" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/PieSectorView" offset="252" parentId="globals" symbolId="PieSectorView" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="395" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="434" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435478" name="&lt;init&gt;" parent="PieSectorApp" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435502" name="&lt;init&gt;" parent="Rez" startPc="268435479">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435521" name="&lt;init&gt;" parent="PieSectorView" startPc="268435503">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435524" name="onStart" parent="PieSectorApp" startPc="268435522">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435577" name="onSettingsChanged" parent="PieSectorApp" startPc="268435525">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435632" name="getInitialView" parent="PieSectorApp" startPc="268435578">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435653" name="initialize" parent="PieSectorApp" startPc="268435633">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435656" name="onStop" parent="PieSectorApp" startPc="268435654">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435762" name="onLayout" parent="PieSectorView" startPc="268435657">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268436117" name="&lt;globals/PieSectorView/&lt;&gt;drawPieSector&gt;" parent="PieSectorView" startPc="268435763">
+            <param id="dc"/>
+            <param id="cx"/>
+            <param id="cy"/>
+            <param id="r"/>
+            <param id="deg"/>
+            <param id="color"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436387" name="loadSettings" parent="PieSectorView" startPc="268436118">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436420" name="initialize" parent="PieSectorView" startPc="268436388">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437146" name="onUpdate" parent="PieSectorView" startPc="268436421">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>
