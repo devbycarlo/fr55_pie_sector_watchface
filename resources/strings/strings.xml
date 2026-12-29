@@ -1,0 +1,14 @@
+<strings>
+    <string id="AppName">Pie Sector FR55</string>
+    <string id="TimeFormatTitle">Time Format</string>
+    <string id="Format12H">12-Hour (30 deg/hr)</string>
+    <string id="Format24H">24-Hour (15 deg/hr)</string>
+    <string id="HourModeTitle">Hour Sweep Mode</string>
+    <string id="ModeSnap">Snap (Discrete)</string>
+    <string id="ModeSmooth">Smooth (Continuous)</string>
+    <string id="ThemeTitle">Dial Polarity</string>
+    <string id="ThemeLight">Light (White BG)</string>
+    <string id="ThemeDark">Dark (Black BG)</string>
+    <string id="TickLengthTitle">Minute Tick Length (px)</string>
+    <string id="TickWidthTitle">Minute Tick Width (px)</string>
+</strings>

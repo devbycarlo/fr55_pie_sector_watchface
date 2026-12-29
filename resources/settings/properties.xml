@@ -1,0 +1,7 @@
+<properties>
+    <property id="use24Hour" type="boolean">false</property>
+    <property id="smoothHour" type="boolean">false</property>
+    <property id="darkMode" type="boolean">true</property>
+    <property id="tickLength" type="number">26</property>
+    <property id="tickWidth" type="number">2</property>
+</properties>
